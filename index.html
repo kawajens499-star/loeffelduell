@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="schrift/schrift.css">
 <script>/* Eigenständige Fassung (GitHub Pages, Android-Paket): ohne Live-Duell, dafür offline spielbar */
-if(/\.github\.io$|\.invalid$/.test(location.hostname)||/[?&]app/.test(location.search)){document.documentElement.classList.add('app');
+if(/\.github\.io$|\.invalid$/.test(location.hostname)||/[?&]app\b/.test(location.search)){document.documentElement.classList.add('app');
 if(!/\.invalid$/.test(location.hostname)){document.head.insertAdjacentHTML('beforeend','<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="img/app/icon-180.png"><link rel="icon" href="img/app/icon-192.png">');if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}}</script>
 <link rel="stylesheet" href="css/stil.css">
 </head>
